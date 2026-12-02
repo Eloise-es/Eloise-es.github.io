@@ -129,7 +129,7 @@ h1, h2, h3, p { margin: 0; }
   letter-spacing: 0.14em;
   text-transform: uppercase;
 }
-.r-sub { text-align: center; color: var(--faded); margin-top: 0.35rem; }
+.r-sub { text-align: center; color: var(--faded); margin: 0.6rem auto 0; max-width: 34rem; text-wrap: pretty; }
 
 /* ---------- Line items: NAME ........ VALUE ---------- */
 
@@ -375,11 +375,3 @@ a.item:hover .item-name { text-decoration: underline; text-underline-offset: 0.2
 .filter button:hover { text-decoration: underline; text-underline-offset: 0.2em; }
 .filter button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
 
-.qty {
-  margin-top: 0.9rem;
-  text-align: center;
-  color: var(--faded);
-  font-size: 0.85rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}

@@ -21,7 +21,7 @@ Styles for every page are in `css/site.css`. The colours are at the top of that 
 2. In `art/index.html`, copy one `<li> … </li>` block.
 3. Change the file names (they appear three times), the description, title, medium and year.
    Set `data-tags` to the filters it belongs under, separated by spaces:
-   `sketchbook`, `canvas`, `postcards`, `collage`. Newest pieces go at the top.
+   `sketchbook`, `canvas`, `postcards`, `collage`, `watercolour`. Newest pieces go at the top.
 4. Update the number of pieces on the home page (`index.html`).
 
 The first piece in the list shows first.

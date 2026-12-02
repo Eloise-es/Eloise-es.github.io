@@ -43,7 +43,7 @@
 
 			<main id="main">
 				<h1 class="r-title">Art</h1>
-				<p class="r-sub">Watercolour, collage, pen and acrylic</p>
+				<p class="r-sub">I&rsquo;ve always loved to create art, and it&rsquo;s been something I&rsquo;ve dropped and come back to many times across the years. For the past year, I&rsquo;ve been creating almost every day, and I love it.</p>
 				<hr class="rule" />
 				<div class="filter" role="group" aria-label="Show only" hidden>
 					<button type="button" data-filter="all" aria-pressed="true">All</button>
@@ -51,20 +51,20 @@
 					<button type="button" data-filter="canvas" aria-pressed="false">Canvas</button>
 					<button type="button" data-filter="postcards" aria-pressed="false">Postcards</button>
 					<button type="button" data-filter="collage" aria-pressed="false">Collage</button>
+					<button type="button" data-filter="watercolour" aria-pressed="false">Watercolour</button>
 				</div>
-				<p class="qty" aria-live="polite" hidden></p>
 				<hr class="rule" />
 				<!--
 					To add a piece: copy one <li> ... </li> block below, put two versions of the
 					image in /images/art/ (a large one, and a "-small" one about 900px wide),
 					then change the file names (three times), the description, title, medium and year.
 					data-tags lists the filters it appears under, separated by spaces:
-					sketchbook, canvas, postcards, collage.
+					sketchbook, canvas, postcards, collage, watercolour.
 					Newest pieces go at the top.
 				-->
 				<ul class="art-grid">
 					<!-- Woodhouse Moor shadows -->
-					<li data-tags="sketchbook">
+					<li data-tags="sketchbook watercolour">
 						<figure class="piece">
 							<button class="piece-frame" type="button" data-full="/images/art/woodhouse-moor-shadows.jpg">
 								<img class="crop" src="/images/art/woodhouse-moor-shadows-small.jpg" alt="Shadows of leaves and two distant figures on a path, painted in deep pink, with a person's shadow in the foreground, in a sketchbook" loading="lazy" />
@@ -78,7 +78,7 @@
 					</li>
 
 					<!-- Hunter -->
-					<li data-tags="sketchbook">
+					<li data-tags="sketchbook watercolour">
 						<figure class="piece">
 							<button class="piece-frame" type="button" data-full="/images/art/hunter.jpg">
 								<img class="crop" src="/images/art/hunter-small.jpg" alt="A plump blackbird with a worm in its beak, in front of a stone wall and green leaves, painted in a sketchbook" loading="lazy" />
@@ -134,7 +134,7 @@
 					</li>
 
 					<!-- Manchester and Leeds -->
-					<li data-tags="postcards">
+					<li data-tags="postcards watercolour">
 						<figure class="piece">
 							<button class="piece-frame" type="button" data-full="/images/art/manchester-and-leeds.jpg">
 								<img class="crop" src="/images/art/manchester-and-leeds-small.jpg" alt="A postcard with two small scenes side by side: a bridge over a canal between tall buildings in Manchester, and a brick building with a pointed tower in Leeds" loading="lazy" />
@@ -190,6 +190,7 @@
 				<p>*ELOISE.ES*</p>
 				<p class="thanks">Thank you for visiting</p>
 				<p class="faded">&copy; Eloise Salmon</p>
+				<p class="faded">Built with help from Claude</p>
 			</footer>
 		</div>
 	</div>

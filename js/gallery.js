@@ -5,17 +5,9 @@
 
 const pieces = Array.from(document.querySelectorAll(".art-grid > li"));
 const filter = document.querySelector(".filter");
-const qty = document.querySelector(".qty");
-
-function showCount() {
-  const shown = pieces.filter((li) => !li.hidden).length;
-  qty.textContent = `Qty: ${shown} ${shown === 1 ? "piece" : "pieces"}`;
-}
 
 if (filter && pieces.length) {
   filter.hidden = false;
-  qty.hidden = false;
-  showCount();
 
   filter.addEventListener("click", (event) => {
     const button = event.target.closest("[data-filter]");
@@ -28,7 +20,6 @@ if (filter && pieces.length) {
       const tags = (li.dataset.tags || "").split(/\s+/);
       li.hidden = tag !== "all" && !tags.includes(tag);
     });
-    showCount();
   });
 }
 
