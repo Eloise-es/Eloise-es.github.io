@@ -141,16 +141,11 @@ main { flex: 1; padding-bottom: 5rem; }
   padding-top: 1.5rem;
 }
 
-.home-text h1 {
-  font-size: clamp(2.8rem, 8vw, 5rem);
-  letter-spacing: -0.01em;
-}
 .home-words {
-  font-family: var(--serif);
-  font-style: italic;
-  font-size: clamp(1.3rem, 3vw, 1.6rem);
-  color: var(--muted);
-  margin: 0.75rem 0 2.5rem;
+  font-size: clamp(2.2rem, 5.5vw, 3.6rem);
+  line-height: 1.12;
+  text-wrap: balance;
+  margin-bottom: 2.5rem;
 }
 .home-links {
   list-style: none;
@@ -197,7 +192,6 @@ main { flex: 1; padding-bottom: 5rem; }
 }
 .about-text h1 { font-size: clamp(2.4rem, 6vw, 3.5rem); margin-bottom: 1.5rem; }
 .about-text p { max-width: 34rem; margin: 0 0 1.1rem; font-size: 1.15rem; }
-.about-text .signoff { margin-top: 2rem; color: var(--muted); font-size: 1rem; }
 .about-photo img { width: 100%; max-width: 26rem; }
 
 @media (min-width: 800px) {
