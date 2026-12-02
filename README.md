@@ -21,7 +21,7 @@ Styles for every page are in `css/site.css`. The colours are at the top of that 
 2. In `art/index.html`, copy one `<li> … </li>` block.
 3. Change the file names (they appear three times), the description, title, medium and year.
    Set `data-tags` to the filters it belongs under, separated by spaces:
-   `sketchbook`, `canvas`, `postcards`, `collage`, `watercolour`. Newest pieces go at the top.
+   `sketchbook`, `canvas`, `postcards`, `collage`, `watercolour`, `other`. Newest pieces go at the top.
 4. Optional: if a photo shows several cards, the zoomed-in tile can show just one. Save a
    portrait close-up of one card as `name-crop.jpg` and use it for the first image
    (`class="crop"`) instead of `name-small.jpg`. Hovering still shows the whole photo.
