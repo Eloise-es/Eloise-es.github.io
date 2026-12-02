@@ -16,9 +16,11 @@ Styles for every page are in `css/site.css`. The colours are at the top of that 
 
 ## Adding a piece of art
 
-1. Put the image in `images/art/`. About 2000px on the long side is plenty.
+1. Put two versions of the image in `images/art/`: a large one (about 2000px on the long side)
+   and a small one ending in `-small` (about 900px), e.g. `hunter.jpg` and `hunter-small.jpg`.
 2. In `art/index.html`, copy one `<li> … </li>` block.
-3. Change the file name (it appears three times), the title, the medium and the year.
+3. Change the file names (they appear three times), the description, title, medium and year.
+4. Update the number of pieces on the home page (`index.html`).
 
 The first piece in the list shows first.
 

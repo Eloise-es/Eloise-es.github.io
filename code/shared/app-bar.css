@@ -9,3 +9,7 @@
 }
 .app-bar a { color: inherit; text-decoration: none; }
 .app-bar a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+/* Centres the old apps' content the way the original site did */
+body.app-page { display: flex; flex-direction: column; min-height: 100vh; }
+body.app-page main { margin: 5% auto auto; }
