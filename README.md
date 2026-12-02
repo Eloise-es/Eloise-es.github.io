@@ -1,42 +1,36 @@
-eloise.es
-==============================
+# eloise.es
 
-Portfolio website
--------------------------------------
+My personal site: art, code and a little about me. Plain HTML and CSS with no build step.
+Push to GitHub and GitHub Pages publishes it.
 
-This portfolio contains my coding projects, as well as an about page and home page. I am currently in the process of rebuilding it from scratch using React, so this version doesn't contain my latest projects.
+## Pages
 
-### Pages built so far...
-*   🏠  Home page (very basic still, would like to improve this)
-*   👩🏼‍💼  About me (pleased with how this part went, I created an interactive mini CV using Bootstrap and it is responsive and mobile friendly)
-*   🖥  Projects (so far very basic, I would like to improve this when I have more projects to show)
+| Page  | File               |
+|-------|--------------------|
+| Home  | `index.html`       |
+| Art   | `art/index.html`   |
+| Code  | `code/index.html`  |
+| About | `about/index.html` |
 
-### Projects already on this site...
-*   🍌  Banana Quiz (18th April, first full coding project)
-*   🔢  Number guessing game
-*   ✅  To do list mini app
-*   🥚  Pokemon list using JavaScript
-*   🌈  Random colour generator
-*   🏓  Ping pong score keeper
-*   🦊  Random fox generator
-*   📺  TV Show search app
+Styles for every page are in `css/site.css`. The colours are at the top of that file.
 
+## Adding a piece of art
 
-### Future project ideas...
-*   🪴  House plant tracker, where you can add plants by type and view info about care
-*   🃏  Score keeper for 'Mus', a Spanish card game
-*   🔎  Multi-language dictionary, showing translations and examples and possibly etymology 
-*   ⏱  Time sheet, to track working hours and hours spent on various projects
-*   📂  Text de-formatter, takes text from PDF etc and removes extra line breaks except where there are real paragraph breaks
-*   🌦️  Home display screen showing weather, events, reminders etc, for use in the home
-*   🥘  Mini recipe website with some of my favourite recipes
-*   🚗  Car comparison site, where you add details of the cars and it compares their cost over time
+1. Put the image in `images/art/`. About 2000px on the long side is plenty.
+2. In `art/index.html`, copy one `<li> … </li>` block.
+3. Change the file name (it appears three times), the title, the medium and the year.
 
-### Built with... 
-<p align="left">
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a>
-<a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a>
-<a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a>
-</p>
-                
+The first piece in the list shows first.
+
+## Code projects
+
+The small apps in `code/` are my original, handmade code from 2022, left as they were.
+The only change is a slim bar on top linking back to the site (`code/shared/app-bar.js`).
+
+## Preview locally
+
+```
+python3 -m http.server
+```
+
+Then open http://localhost:8000.

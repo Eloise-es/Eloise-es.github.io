@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+<rect width="1000" height="1000" fill="#dcd6cc"/>
+<rect x="60.0" y="60.0" width="880.0" height="880.0" fill="none" stroke="#a39785" stroke-width="12.0"/>
+<circle cx="500.0" cy="500.0" r="220.0" fill="#a39785" opacity="0.55"/>
+<text x="500.0" y="880.0" text-anchor="middle" font-family="Georgia, serif" font-size="50.0" fill="#3a3630">Placeholder 09 · 1000×1000</text>
+</svg>

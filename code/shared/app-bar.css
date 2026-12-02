@@ -1,0 +1,11 @@
+/* A slim bar on top of the old, handmade apps. The apps themselves are left as they were. */
+body { background-color: #f4f1ea; }
+.app-bar {
+  display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+  padding: 0.75rem 1.25rem;
+  background: #f4f1ea; border-bottom: 1px solid #ddd7cb;
+  font: 15px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+.app-bar a { color: #22201c; text-decoration: none; }
+.app-bar a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.app-bar .app-bar-name { font-weight: 600; }
