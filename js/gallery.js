@@ -1,30 +1,63 @@
-// Art page: opens a piece full-screen when you click it.
-// Arrow keys or the ← → buttons move between pieces; Esc or "Close" closes it.
+// Art page.
+// 1. Filter: the buttons above the grid show only pieces with that tag (data-tags on each <li>).
+// 2. Full-screen view: click a piece to open it. Arrow keys or the ← → buttons move between
+//    the pieces currently shown; Esc or "Close" closes it.
 
-const frames = Array.from(document.querySelectorAll(".piece-frame"));
+const pieces = Array.from(document.querySelectorAll(".art-grid > li"));
+const filter = document.querySelector(".filter");
+const qty = document.querySelector(".qty");
+
+function showCount() {
+  const shown = pieces.filter((li) => !li.hidden).length;
+  qty.textContent = `Qty: ${shown} ${shown === 1 ? "piece" : "pieces"}`;
+}
+
+if (filter && pieces.length) {
+  filter.hidden = false;
+  qty.hidden = false;
+  showCount();
+
+  filter.addEventListener("click", (event) => {
+    const button = event.target.closest("[data-filter]");
+    if (!button) return;
+    const tag = button.dataset.filter;
+    filter.querySelectorAll("[data-filter]").forEach((b) => {
+      b.setAttribute("aria-pressed", String(b === button));
+    });
+    pieces.forEach((li) => {
+      const tags = (li.dataset.tags || "").split(/\s+/);
+      li.hidden = tag !== "all" && !tags.includes(tag);
+    });
+    showCount();
+  });
+}
+
 const box = document.querySelector(".lightbox");
 
-if (box && frames.length) {
+if (box && pieces.length) {
   const boxImg = box.querySelector(".lightbox-stage img");
   const boxTitle = box.querySelector(".lightbox-caption .piece-title");
   const boxMeta = box.querySelector(".lightbox-caption .piece-meta");
+  let visible = [];
   let current = 0;
   let opener = null;
 
   function show(index) {
-    current = (index + frames.length) % frames.length;
-    const frame = frames[current];
-    const figure = frame.closest(".piece");
+    current = (index + visible.length) % visible.length;
+    const li = visible[current];
+    const frame = li.querySelector(".piece-frame");
     boxImg.src = frame.dataset.full;
     boxImg.alt = frame.querySelector(".crop").alt;
-    boxTitle.textContent = figure.querySelector(".piece-title").textContent;
-    boxMeta.textContent = figure.querySelector(".piece-meta").textContent;
+    boxTitle.textContent = li.querySelector(".piece-title").textContent;
+    boxMeta.textContent = li.querySelector(".piece-meta").textContent;
   }
 
-  frames.forEach((frame, i) => {
+  pieces.forEach((li) => {
+    const frame = li.querySelector(".piece-frame");
     frame.addEventListener("click", () => {
+      visible = pieces.filter((p) => !p.hidden);
       opener = frame;
-      show(i);
+      show(visible.indexOf(li));
       box.showModal();
     });
   });

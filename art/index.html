@@ -45,29 +45,40 @@
 				<h1 class="r-title">Art</h1>
 				<p class="r-sub">Watercolour, collage, pen and acrylic</p>
 				<hr class="rule" />
+				<div class="filter" role="group" aria-label="Show only" hidden>
+					<button type="button" data-filter="all" aria-pressed="true">All</button>
+					<button type="button" data-filter="sketchbook" aria-pressed="false">Sketchbook</button>
+					<button type="button" data-filter="canvas" aria-pressed="false">Canvas</button>
+					<button type="button" data-filter="postcards" aria-pressed="false">Postcards</button>
+					<button type="button" data-filter="collage" aria-pressed="false">Collage</button>
+				</div>
+				<p class="qty" aria-live="polite" hidden></p>
+				<hr class="rule" />
 				<!--
 					To add a piece: copy one <li> ... </li> block below, put two versions of the
 					image in /images/art/ (a large one, and a "-small" one about 900px wide),
 					then change the file names (three times), the description, title, medium and year.
-					The first piece in the list shows first.
+					data-tags lists the filters it appears under, separated by spaces:
+					sketchbook, canvas, postcards, collage.
+					Newest pieces go at the top.
 				-->
 				<ul class="art-grid">
-					<!-- Mont Saint Michel -->
-					<li>
+					<!-- Woodhouse Moor shadows -->
+					<li data-tags="sketchbook">
 						<figure class="piece">
-							<button class="piece-frame" type="button" data-full="/images/art/mont-saint-michel.jpg">
-								<img class="crop" src="/images/art/mont-saint-michel-small.jpg" alt="Mont Saint-Michel outlined in black over collaged dictionary pages, under a fiery red and orange sky" loading="lazy" />
-								<img class="whole" src="/images/art/mont-saint-michel-small.jpg" alt="" loading="lazy" />
+							<button class="piece-frame" type="button" data-full="/images/art/woodhouse-moor-shadows.jpg">
+								<img class="crop" src="/images/art/woodhouse-moor-shadows-small.jpg" alt="Shadows of leaves and two distant figures on a path, painted in deep pink, with a person's shadow in the foreground, in a sketchbook" loading="lazy" />
+								<img class="whole" src="/images/art/woodhouse-moor-shadows-small.jpg" alt="" loading="lazy" />
 							</button>
 							<figcaption>
-								<span class="piece-title">Mont Saint Michel</span>
-								<span class="piece-meta">Collage and acrylic on canvas, 2022</span>
+								<span class="piece-title">Woodhouse Moor shadows</span>
+								<span class="piece-meta">Watercolour, 2026</span>
 							</figcaption>
 						</figure>
 					</li>
 
 					<!-- Hunter -->
-					<li>
+					<li data-tags="sketchbook">
 						<figure class="piece">
 							<button class="piece-frame" type="button" data-full="/images/art/hunter.jpg">
 								<img class="crop" src="/images/art/hunter-small.jpg" alt="A plump blackbird with a worm in its beak, in front of a stone wall and green leaves, painted in a sketchbook" loading="lazy" />
@@ -81,7 +92,7 @@
 					</li>
 
 					<!-- The best for your art -->
-					<li>
+					<li data-tags="collage">
 						<figure class="piece">
 							<button class="piece-frame" type="button" data-full="/images/art/the-best-for-your-art.jpg">
 								<img class="crop" src="/images/art/the-best-for-your-art-small.jpg" alt="Collage of a diver, fish and a small boat on a painted blue sea, with photos of a street, books and a garden, and the words 'the best for your art' in Dutch, French and German" loading="lazy" />
@@ -94,11 +105,39 @@
 						</figure>
 					</li>
 
+					<!-- Mont Saint Michel -->
+					<li data-tags="canvas collage">
+						<figure class="piece">
+							<button class="piece-frame" type="button" data-full="/images/art/mont-saint-michel.jpg">
+								<img class="crop" src="/images/art/mont-saint-michel-small.jpg" alt="Mont Saint-Michel outlined in black over collaged dictionary pages, under a fiery red and orange sky" loading="lazy" />
+								<img class="whole" src="/images/art/mont-saint-michel-small.jpg" alt="" loading="lazy" />
+							</button>
+							<figcaption>
+								<span class="piece-title">Mont Saint Michel</span>
+								<span class="piece-meta">Collage and acrylic on canvas, 2022</span>
+							</figcaption>
+						</figure>
+					</li>
+
+					<!-- Three mini landscapes -->
+					<li data-tags="canvas">
+						<figure class="piece">
+							<button class="piece-frame" type="button" data-full="/images/art/three-mini-landscapes.jpg">
+								<img class="crop" src="/images/art/three-mini-landscapes-small.jpg" alt="Three small canvases on a wooden table: hills and a lake behind a wooden fence, a green mountain, and a black and white road through pine trees" loading="lazy" />
+								<img class="whole" src="/images/art/three-mini-landscapes-small.jpg" alt="" loading="lazy" />
+							</button>
+							<figcaption>
+								<span class="piece-title">Three mini landscapes</span>
+								<span class="piece-meta">Acrylic on canvas, 2022</span>
+							</figcaption>
+						</figure>
+					</li>
+
 					<!-- Manchester and Leeds -->
-					<li>
+					<li data-tags="postcards">
 						<figure class="piece">
 							<button class="piece-frame" type="button" data-full="/images/art/manchester-and-leeds.jpg">
-								<img class="crop" src="/images/art/manchester-and-leeds-small.jpg" alt="Two small scenes side by side: a bridge over a canal between tall buildings in Manchester, and a brick building with a pointed tower in Leeds" loading="lazy" />
+								<img class="crop" src="/images/art/manchester-and-leeds-small.jpg" alt="A postcard with two small scenes side by side: a bridge over a canal between tall buildings in Manchester, and a brick building with a pointed tower in Leeds" loading="lazy" />
 								<img class="whole" src="/images/art/manchester-and-leeds-small.jpg" alt="" loading="lazy" />
 							</button>
 							<figcaption>
@@ -109,7 +148,7 @@
 					</li>
 
 					<!-- Self portrait -->
-					<li>
+					<li data-tags="canvas">
 						<figure class="piece">
 							<button class="piece-frame" type="button" data-full="/images/art/self-portrait.jpg">
 								<img class="crop" src="/images/art/self-portrait-small.jpg" alt="Close-up self portrait with a blonde fringe and pale blue eyes, looking to the side" loading="lazy" />
@@ -118,34 +157,6 @@
 							<figcaption>
 								<span class="piece-title">Self portrait</span>
 								<span class="piece-meta">Acrylic on hardboard, 2010</span>
-							</figcaption>
-						</figure>
-					</li>
-
-					<!-- Three mini landscapes -->
-					<li>
-						<figure class="piece">
-							<button class="piece-frame" type="button" data-full="/images/art/three-mini-landscapes.jpg">
-								<img class="crop" src="/images/art/three-mini-landscapes-small.jpg" alt="Three small canvases: hills and a lake behind a wooden fence, a green mountain, and a black and white road through pine trees" loading="lazy" />
-								<img class="whole" src="/images/art/three-mini-landscapes-small.jpg" alt="" loading="lazy" />
-							</button>
-							<figcaption>
-								<span class="piece-title">Three mini landscapes</span>
-								<span class="piece-meta">Acrylic on canvas, 2022</span>
-							</figcaption>
-						</figure>
-					</li>
-
-					<!-- Woodhouse Moor shadows -->
-					<li>
-						<figure class="piece">
-							<button class="piece-frame" type="button" data-full="/images/art/woodhouse-moor-shadows.jpg">
-								<img class="crop" src="/images/art/woodhouse-moor-shadows-small.jpg" alt="Shadows of leaves and two distant figures on a path, painted in deep pink, with a person's shadow in the foreground" loading="lazy" />
-								<img class="whole" src="/images/art/woodhouse-moor-shadows-small.jpg" alt="" loading="lazy" />
-							</button>
-							<figcaption>
-								<span class="piece-title">Woodhouse Moor shadows</span>
-								<span class="piece-meta">Watercolour, 2026</span>
 							</figcaption>
 						</figure>
 					</li>

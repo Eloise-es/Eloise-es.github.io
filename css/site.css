@@ -351,3 +351,35 @@ a.item:hover .item-name { text-decoration: underline; text-underline-offset: 0.2
 .home-links { gap: 0.6rem; }
 .home-links .item { align-items: last baseline; }
 .home-links .item-name { text-transform: none; letter-spacing: 0; }
+
+/* ---------- Art filter ---------- */
+
+[hidden] { display: none !important; }
+
+.filter {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4rem 0.5rem;
+}
+.filter button {
+  font: 600 0.85rem/1.4 var(--mono);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink);
+  background: none;
+  border: 1px solid var(--ink);
+  padding: 0.25rem 0.65rem;
+  cursor: pointer;
+}
+.filter button:hover { text-decoration: underline; text-underline-offset: 0.2em; }
+.filter button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+
+.qty {
+  margin-top: 0.9rem;
+  text-align: center;
+  color: var(--faded);
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
