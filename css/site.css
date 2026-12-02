@@ -2,11 +2,11 @@
    Colours live here at the top, so they're easy to change. */
 
 :root {
-  --paper: #f6f3ee;   /* page background */
+  --paper: #f8f8f6;   /* page background, a plain gallery white */
   --ink: #22201c;     /* main text */
-  --muted: #6f695f;   /* secondary text */
-  --line: #e1dcd2;    /* thin rules and borders */
-  --tile: #ebe7df;    /* behind artwork in the grid */
+  --muted: #686966;   /* secondary text */
+  --line: #e2e2de;    /* thin rules and borders */
+  --tile: #efefec;    /* behind artwork in the grid */
   --accent: #3f5f8a;  /* links on hover, a quiet Delft blue */
 
   --serif: "Newsreader", Georgia, serif;
