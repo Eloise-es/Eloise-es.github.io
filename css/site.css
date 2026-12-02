@@ -341,3 +341,8 @@ a.item:hover .item-name { text-decoration: underline; text-underline-offset: 0.2
 
 /* The mail icon is drawn as an outline rather than filled */
 .icons svg.outline { fill: none; stroke: var(--ink); stroke-width: 2; stroke-linejoin: round; }
+
+/* On phones and tablets (no hover), the homepage rainbow stays in colour */
+@media (hover: none) {
+  .home-photo .print { filter: none; }
+}
