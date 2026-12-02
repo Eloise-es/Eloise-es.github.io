@@ -346,3 +346,8 @@ a.item:hover .item-name { text-decoration: underline; text-underline-offset: 0.2
 @media (hover: none) {
   .home-photo .print { filter: none; }
 }
+
+/* Homepage links: written as sentences, so no capitals */
+.home-links { gap: 0.6rem; }
+.home-links .item { align-items: last baseline; }
+.home-links .item-name { text-transform: none; letter-spacing: 0; }
